@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "titre": "Dahl de lentilles corail",
+    "nombre_de_portions": 4,
+    "temps_de_preparation": "10 min",
+    "temps_de_cuisson": "20 min"
+  },
+  "ingredients": [
+    {
+      "nom": "lentilles corail",
+      "quantite": 300,
+      "unite": "g",
+      "notes": ""
+    },
+    {
+      "nom": "oignon jaune",
+      "quantite": 2,
+      "unite": "pièce",
+      "notes": ""
+    },
+    {
+      "nom": "ail",
+      "quantite": 2,
+      "unite": "gousses",
+      "notes": ""
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": 2,
+      "unite": "cm",
+      "notes": ""
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": 400,
+      "unite": "g",
+      "notes": ""
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": 50,
+      "unite": "cl",
+      "notes": ""
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": 50,
+      "unite": "cl",
+      "notes": ""
+    },
+    {
+      "nom": "pousses d’épinards",
+      "quantite": 200,
+      "unite": "g",
+      "notes": ""
+    },
+    {
+      "nom": "ghee ou huile d’olive",
+      "quantite": 1,
+      "unite": "cuillère à soupe",
+      "notes": ""
+    },
+    {
+      "nom": "cumin moulu",
+      "quantite": 1,
+      "unite": "cuillère à café",
+      "notes": ""
+    },
+    {
+      "nom": "coriandre moulue",
+      "quantite": 1,
+      "unite": "cuillère à café",
+      "notes": ""
+    },
+    {
+      "nom": "graines de moutarde",
+      "quantite": 1,
+      "unite": "cuillère à café",
+      "notes": ""
+    },
+    {
+      "nom": "curcuma en poudre",
+      "quantite": 2,
+      "unite": "cuillères à café",
+      "notes": ""
+    },
+    {
+      "nom": "garam masala",
+      "quantite": 1,
+      "unite": "cuillère à café",
+      "notes": ""
+    },
+    {
+      "nom": "citron jaune",
+      "quantite": 1,
+      "unite": "pièce",
+      "notes": "jus seulement"
+    }
+  ],
+  "etapes": [
+    {
+      "numero": 1,
+      "description": "Rincez et égouttez les lentilles corail. Pelez les oignons et ciselez-les finement. Pelez et dégermez l’ail puis pressez-le avec le gingembre."
+    },
+    {
+      "numero": 2,
+      "description": "Faites fondre un peu de ghee (ou d’huile d’olive) dans une grande sauteuse et faites-y revenir les oignons. Ajoutez les gousses d’ail, le gingembre pressé et les épices. Laissez cuire quelques instants."
+    },
+    {
+      "numero": 3,
+      "description": "Ajoutez les lentilles, les tomates concassées, le lait de coco et le bouillon, mélangez bien puis laissez mijoter 20 minutes en remuant."
+    },
+    {
+      "numero": 4,
+      "description": "À la fin de la cuisson, ajoutez le jus du citron et les pousses d’épinards. Mélangez bien et servez avec du riz basmati."
+    }
+  ],
+  "astuces": []
+}
+

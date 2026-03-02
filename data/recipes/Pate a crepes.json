@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "titre": "Crêpes bretonnes",
+    "nombre_de_portions": "12 crêpes",
+    "temps_de_preparation": "30 min",
+    "temps_de_cuisson": "10 min"
+  },
+  "ingredients": [
+    {
+      "nom": "farine de froment",
+      "quantite": 250,
+      "unite": "g"
+    },
+    {
+      "nom": "beurre",
+      "quantite": 50,
+      "unite": "g"
+    },
+    {
+      "nom": "lait",
+      "quantite": 50,
+      "unite": "cl"
+    },
+    {
+      "nom": "eau",
+      "quantite": 10,
+      "unite": "cl"
+    },
+    {
+      "nom": "œufs",
+      "quantite": 4,
+      "unite": "pièces"
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": 2,
+       "unite": "cuillères à soupe"
+    },
+    {
+      "nom": "sel",
+      "quantite": 1,
+       "unite": "pincée"
+    }
+  ],
+  "etapes": [
+    {
+      "numero": 1,
+      "description": "Dans un saladier, ajoutez la farine de froment, 2 cuillères à soupe de sucre et une pincée de sel."
+    },
+    {
+      "numero": 2,
+      "description": "Versez le lait puis l'eau progressivement tout en battant avec un fouet."
+    },
+    {
+      "numero": 3,
+      "description": "Ensuite, rajoutez le beurre préalablement fondu et les œufs pour finir."
+    },
+    {
+      "numero": 4,
+      "description": "Laissez la pâte à crêpes reposer pendant 30 à 45 min au frais."
+    }
+  ],
+  "astuces": [
+    "Pour éviter les grumeaux : mélangez d'abord les ingrédients solides, ajoutez les ingrédients liquides puis les œufs en dernier.",
+    "Pour une version chocolatée, ajoutez 5 cuillères de cacao en poudre dans votre pâte."
+  ]
+}
+
