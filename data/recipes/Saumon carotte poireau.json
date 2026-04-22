@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "titre": "Saumon aux poireaux et carottes",
+    "nombre_de_portions": 4,
+    "temps_de_preparation": "10 min",
+    "temps_de_cuisson": "45 min"
+  },
+  "ingredients": [
+    {
+      "nom": "poireau",
+      "quantite": 1,
+      "unite": "pièce",
+      "notes": null
+    },
+    {
+      "nom": "sel",
+      "quantite": 1,
+      "unite": "pincée",
+      "notes": null
+    },
+    {
+      "nom": "beurre",
+      "quantite": 15,
+      "unite": "g",
+      "notes": "+ 1 cuillère à soupe d'huile"
+    },
+    {
+      "nom": "saumon",
+      "quantite": 2,
+      "unite": "pavés",
+      "notes": null
+    },
+    {
+      "nom": "vin blanc",
+      "quantite": 10,
+      "unite": "cl",
+      "notes": null
+    },
+    {
+      "nom": "crème liquide",
+      "quantite": 20,
+      "unite": "cl",
+      "notes": null
+    },
+    {
+      "nom": "citron",
+      "quantite": 1,
+      "unite": "pièce",
+      "notes": null
+    }
+  ],
+  "etapes": [
+    {
+      "numero": 1,
+      "description": "Couper en julienne les carottes et le poireau."
+    },
+    {
+      "numero": 2,
+      "description": "Dans une sauteuse, les faire revenir dans un mélange beurre et huile, à feu moyen pendant 10 min, en remuant de temps en temps."
+    },
+    {
+      "numero": 3,
+      "description": "Mouiller à fleur avec le vin blanc."
+    },
+    {
+      "numero": 4,
+      "description": "Cuire à couvert environ 10 min, pour que les légumes soient croquants."
+    },
+    {
+      "numero": 5,
+      "description": "Saler, ajouter le jus du citron, remuer et poser le saumon."
+    },
+    {
+      "numero": 6,
+      "description": "Cuire à couvert, à feu doux, pendant environ 20 ou 25 min, selon l'épaisseur des pavés."
+    },
+    {
+      "numero": 7,
+      "description": "À mi-cuisson, mettre la crème liquide."
+    }
+  ],
+  "astuces": []
+}
