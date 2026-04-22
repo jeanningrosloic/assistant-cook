@@ -4,4 +4,8 @@ version = "0.1.0"
 description = "AI assistant capable of interacting orally with a cooking person to provide information about stored recipes (ex: ingrdients, steps, etc.). The benefit being the cooking person does not need to touch any screen during the cooking session"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "django>=6.0.4",
+    "django-cors-headers>=4.9.0",
+    "djangorestframework>=3.17.1",
+]
